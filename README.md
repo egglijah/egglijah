@@ -1,16 +1,21 @@
-## Hi there 👋
+<div aria-hidden="true">
+  
+```text
+                                 ░██ ░██  ░██            ░██        
+                                 ░██                     ░██        
+ ░███████   ░████████  ░████████ ░██ ░██  ░██  ░██████   ░████████  
+░██    ░██ ░██    ░██ ░██    ░██ ░██ ░██  ░██       ░██  ░██    ░██ 
+░█████████ ░██    ░██ ░██    ░██ ░██ ░██  ░██  ░███████  ░██    ░██ 
+░██        ░██   ░███ ░██   ░███ ░██ ░██  ░██ ░██   ░██  ░██    ░██ 
+ ░███████   ░█████░██  ░█████░██ ░██ ░██  ░██  ░█████░██ ░██    ░██ 
+                  ░██        ░██          ░██                       
+            ░███████   ░███████         ░███                        
+                                                                    
+```
 
-<!--
-**egglijah/egglijah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+- more commonly known as eli
+- documentation enthusiast 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+find me // [egglijah.dev](https://egglijah.dev)
